@@ -62,17 +62,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0342-power-of-four) |
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0342-power-of-four) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0342-power-of-four) |
 ## Backtracking
 |  |
