@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0007-reverse-integer) |
 | [0231-power-of-two](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0258-add-digits) |
 | [0342-power-of-four](https://github.com/gauravsangwan24908-cloud/CompCoding/tree/master/0342-power-of-four) |
